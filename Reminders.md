@@ -1,8 +1,8 @@
 # Invoked Response
 
-## Name
+## Command
 
-==> reminder - Add and delete reminders
+==> reminder
 
 ## Synopsis
 
