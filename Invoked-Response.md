@@ -40,16 +40,16 @@ Using `list` will list all current reminders, in order of how close they are to 
 
 `==> reminder add "Everyone" days:0;hours:6;minutes:04 "Match #55" "Drive team should return to the pits and prepare!"`
 
-    _"Created reminder for **Match #55** in 6 hours and four minutes."_
+_"Created reminder for **Match #55** in 6 hours and four minutes."_
 
 **List current reminders**
 
 `==> reminder list`
 
-    _"Reminder in 6 hours and 4 minutes for **Match #55**."_
+_"Reminder in 6 hours and 4 minutes for **Match #55**."_
 
 **Remove an existing reminder**
 
 `==> reminder del "Match #55"`
 
-    _"Removed reminder for **Match #55**."_
+_"Removed reminder for **Match #55**."_
