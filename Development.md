@@ -23,8 +23,12 @@ This has the benefit of managing all required dependencies, without undue hassle
 
 By default, Gradle is not configured to pass any arguments to the Java environment.
 However, it is necessary to provide the Bot Token as the first argument.
-To pass arguments to CARIS, use the:
+To pass arguments to CARIS, use the flag:
 
     -PrunArgs="['Arg1','Arg2','Arg3']"
 
-Flag, with as many arguments as necessary.
+It is possible to include as many arguments as necessary.
+
+The complete command may look like:
+
+    gradle run -PrunArgs="['TOKEN']"
